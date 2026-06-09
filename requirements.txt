@@ -1,0 +1,6 @@
+numpy>=1.24
+soundcard>=0.4.3
+faster-whisper>=1.0.0
+opencc-python-reimplemented>=0.1.7
+# Optional: fallback translator (not needed if using DeepSeek API)
+# deep-translator>=1.11
